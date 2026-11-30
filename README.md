@@ -425,6 +425,15 @@ B01–B08 form the primary web vertical-slice target (AI-specific portions may f
 
 The same capture and tagging operations support home renovation (products, contractors, designs), academic research (articles, quotations, deadlines), shopping (products, prices, stores), job searching (listings, interviews), event planning (venues, suppliers, costs), real estate (listings, viewings) and personal knowledge management (articles, ideas, references).
 
+
+## Immediate web viability prototype
+
+The current development target is a browser-only vertical slice through M5, with selected visualization and tagging capabilities brought forward from M6/M7. Android, iOS and native Tauri work are deferred. The prototype is in `index.html`; serve the repository with a static HTTP server (for example `python -m http.server 8000`) and open localhost:8000. GitHub Pages can also serve the root if enabled.
+
+Evaluate the seeded Zermatt hiking and Interlaken cooking-class artifacts, capture URLs and screenshots via paste or file selection, review rule-based tag suggestions, edit dates and status, search and save views, switch between list, schematic time-aware map, grouped calendar/timeline and board, reload to verify local persistence, and export JSON. The sample dates intentionally omit a year. No booking is implied.
+
+Prototype shortcuts: single HTML file with vanilla JavaScript, localStorage, JSON export, two fixed schematic map locations, limited rule-based parsing, no browser extension, no AI provider, no Markdown vault or synchronization. These are not production architecture decisions. M0–M5 are not formally complete; browser runtime acceptance testing and deployment remain outstanding. The full roadmap below remains the long-term target.
+
 ## Development roadmap
 
 The travel scenario below is the primary vertical slice. The following sequencing retains the full target scope.
